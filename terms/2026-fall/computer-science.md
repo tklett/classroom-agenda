@@ -13,6 +13,14 @@ title: Computer Science — Agenda
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 14 (Nov 23–27)</strong></summary>
+
+### Monday, Nov 23
+- CertMaster work time
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 13 (Nov 16–20)</strong></summary>
 
 ### Friday, Nov 20

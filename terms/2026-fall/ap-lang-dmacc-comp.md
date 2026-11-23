@@ -13,6 +13,15 @@ title: AP Lang / DMACC Comp — Agenda
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 14 (Nov 23–27)</strong></summary>
+
+### Monday, Nov 23
+- Review two real student examples from Friday's exercise (one agree, one disagree)
+- Read and annotate "No More Periods When Texting. Period." (NYT) — keep your copy, you'll need it tomorrow
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 13 (Nov 16–20)</strong></summary>
 
 ### Friday, Nov 20

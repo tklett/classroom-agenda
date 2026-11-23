@@ -13,6 +13,14 @@ title: Dystopian Literature — Agenda
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 14 (Nov 23–27)</strong></summary>
+
+### Monday, Nov 23
+- "The Next Mechanical Hound": research real surveillance robotics, then design a future version of the novel's Mechanical Hound as a product spec sheet
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 13 (Nov 16–20)</strong></summary>
 
 ### Friday, Nov 20
