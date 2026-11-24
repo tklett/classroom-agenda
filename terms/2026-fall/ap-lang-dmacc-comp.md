@@ -8,14 +8,15 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Nov 24** — *Plan, not yet confirmed. Check back after class for what actually happened.* (Wednesday bell schedule today.)
-
-- Graded Summary-Analysis writing day, based on Monday's article
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 14 (Nov 23–27)</strong></summary>
+
+### Tuesday, Nov 24
+- Graded Summary-Analysis writing day, based on Monday's article
 
 ### Monday, Nov 23
 - Review two real student examples from Friday's exercise (one agree, one disagree)

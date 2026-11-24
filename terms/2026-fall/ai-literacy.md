@@ -15,6 +15,10 @@ title: AI Literacy — Agenda
 <details markdown="1" open>
 <summary><strong>Week 14 (Nov 23–27)</strong></summary>
 
+### Tuesday, Nov 24
+- Code.org "Hour of AI" activity
+- Local LLM testing
+
 ### Monday, Nov 23
 - Return to adcouncil.org: analyze a campaign's audience, claim, and through-line
 - Brainstorm 2–3 campaign topics you actually care about
