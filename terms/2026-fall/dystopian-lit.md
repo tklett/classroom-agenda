@@ -13,6 +13,15 @@ title: Dystopian Literature — Agenda
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Monday, Nov 30
+- Continue reading *Fahrenheit 451*
+- Figurative language notes
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 14 (Nov 23–27)</strong></summary>
 
 ### Tuesday, Nov 24

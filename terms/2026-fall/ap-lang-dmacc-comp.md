@@ -13,6 +13,14 @@ title: AP Lang / DMACC Comp — Agenda
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Monday, Nov 30
+- Peer review annotated bibliographies, then start writing the research paper
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 14 (Nov 23–27)</strong></summary>
 
 ### Tuesday, Nov 24

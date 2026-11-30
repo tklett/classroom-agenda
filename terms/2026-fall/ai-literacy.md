@@ -13,6 +13,15 @@ title: AI Literacy — Agenda
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Monday, Nov 30
+- Journal: "Where Credit Is Due"
+- Unit 4 Baseline Writing Sample: write about your campaign topic, 100% your own words, no AI
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 14 (Nov 23–27)</strong></summary>
 
 ### Tuesday, Nov 24
