@@ -8,7 +8,11 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Tuesday, Dec 1** — *Plan, not yet confirmed. Check back after class for what actually happened.*
+
+- TED Talk: "How to Ikigai"
+- Continue reading *Siddhartha*
+- Grammar review
 
 ---
 

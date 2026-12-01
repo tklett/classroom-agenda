@@ -8,7 +8,9 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Tuesday, Dec 1** — *Plan, not yet confirmed. Check back after class for what actually happened.*
+
+- Combine your baseline answers into one flowing piece of writing, no AI
 
 ---
 

@@ -8,7 +8,11 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Tuesday, Dec 1** — *Plan, not yet confirmed. Check back after class for what actually happened.*
+
+- Ideology discussion: how space and architecture shape unspoken assumptions
+- Read an article excerpt on AI classroom surveillance, then journal
+- Continue reading *Fahrenheit 451*
 
 ---
 
