@@ -8,14 +8,15 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 1** — *Plan, not yet confirmed. Check back after class for what actually happened.*
-
-- Combine your baseline answers into one flowing piece of writing, no AI
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Tuesday, Dec 1
+- Combine your baseline answers into one flowing piece of writing, no AI
 
 ### Monday, Nov 30
 - Unit 4 Baseline Writing Sample: write about your campaign topic, 100% your own words, no AI

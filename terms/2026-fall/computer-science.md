@@ -8,14 +8,15 @@ title: Computer Science — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 1** — *Plan, not yet confirmed. Check back after class for what actually happened.*
-
-- PC Build Lab
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Tuesday, Dec 1
+- PC Build Lab
 
 ### Monday, Nov 30
 - PC Build Lab

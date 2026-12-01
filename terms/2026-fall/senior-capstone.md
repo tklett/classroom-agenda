@@ -8,16 +8,17 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 1** — *Plan, not yet confirmed. Check back after class for what actually happened.*
-
-- TED Talk: "How to Ikigai"
-- Continue reading *Siddhartha*
-- Grammar review
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Tuesday, Dec 1
+- TED Talk: "How to Ikigai"
+- Continue reading *Siddhartha*
+- Grammar review
 
 ### Monday, Nov 30
 - Continue reading *Siddhartha*

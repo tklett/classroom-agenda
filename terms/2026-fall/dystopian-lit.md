@@ -8,16 +8,17 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 1** — *Plan, not yet confirmed. Check back after class for what actually happened.*
-
-- Ideology discussion: how space and architecture shape unspoken assumptions
-- Read an article excerpt on AI classroom surveillance, then journal
-- Continue reading *Fahrenheit 451*
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Tuesday, Dec 1
+- Ideology discussion: how space and architecture shape unspoken assumptions
+- Read an article excerpt on AI classroom surveillance, then journal
+- Continue reading *Fahrenheit 451*
 
 ### Monday, Nov 30
 - Continue reading *Fahrenheit 451*

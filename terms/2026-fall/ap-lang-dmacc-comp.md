@@ -8,14 +8,15 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 1** — *Plan, not yet confirmed. Check back after class for what actually happened.*
-
-- Annotated Bibliography Final Submission (individual credit)
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Tuesday, Dec 1
+- Annotated Bibliography Final Submission (individual credit)
 
 ### Monday, Nov 30
 - Peer review annotated bibliographies, then start writing the research paper
