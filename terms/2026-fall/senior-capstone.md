@@ -8,14 +8,17 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Wednesday, Dec 2
-- Continue reading *Siddhartha*
-- Vocab root practice set
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Wednesday, Dec 2
+- Continue reading *Siddhartha*
+- Vocab root practice set
+- 5 Second Rule board game
 
 ### Tuesday, Dec 1
 - TED Talk: "How to Ikigai"

@@ -8,14 +8,16 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Wednesday, Dec 2
-- Finish and submit annotated bibliography
-- If finished: TSIS Exercise 1 (pp. 100–101)
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Wednesday, Dec 2
+- Finish and submit annotated bibliography
+- If finished: "So What? Who Cares?" exercise applying TSIS Ch. 7 to a source from your annotated bibliography
 
 ### Tuesday, Dec 1
 - Annotated Bibliography Final Submission (individual credit)

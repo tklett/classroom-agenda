@@ -8,14 +8,16 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Wednesday, Dec 2
-- Continue reading *Fahrenheit 451*
-- Character maps
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Wednesday, Dec 2
+- Continue reading *Fahrenheit 451*
+- Characters organizer (Montag, Clarisse, Mildred, Beatty, Faber, Mechanical Hound, Phelps)
 
 ### Tuesday, Dec 1
 - Ideology discussion: how space and architecture shape unspoken assumptions
