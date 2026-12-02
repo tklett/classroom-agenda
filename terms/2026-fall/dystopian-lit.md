@@ -8,7 +8,9 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Wednesday, Dec 2
+- Continue reading *Fahrenheit 451*
+- Character maps
 
 ---
 

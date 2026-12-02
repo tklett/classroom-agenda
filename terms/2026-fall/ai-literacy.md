@@ -8,7 +8,8 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Wednesday, Dec 2
+- Create an AI-revised version of your baseline, then compare it to your own revision
 
 ---
 

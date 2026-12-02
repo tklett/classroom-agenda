@@ -8,7 +8,9 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Wednesday, Dec 2
+- Finish and submit annotated bibliography
+- If finished: TSIS Exercise 1 (pp. 100–101)
 
 ---
 
