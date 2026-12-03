@@ -8,14 +8,16 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Thursday, Dec 3
-- Continue reading *Fahrenheit 451*
-- Part II small-group discussion
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Thursday, Dec 3
+- Continue reading *Fahrenheit 451*
+- Part II small-group discussion
 
 ### Wednesday, Dec 2
 - Continue reading *Fahrenheit 451*

@@ -8,14 +8,16 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Thursday, Dec 3
-- Review annotated bibliography examples
-- Start individual research paper planning
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Thursday, Dec 3
+- Review annotated bibliography examples
+- Start individual research paper planning
 
 ### Wednesday, Dec 2
 - Finish and submit annotated bibliography
