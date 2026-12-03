@@ -8,7 +8,9 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Thursday, Dec 3
+- Continue reading *Fahrenheit 451*
+- Part II small-group discussion
 
 ---
 

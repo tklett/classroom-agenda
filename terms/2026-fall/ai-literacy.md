@@ -8,7 +8,9 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Thursday, Dec 3
+- Voice Audit Poster: compare your baseline, your revision, and the AI's revision
+- AI credential certificate work time
 
 ---
 
