@@ -8,7 +8,8 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Friday, Dec 4
+- "Real Artists" Bridge Day: listen to Ken Liu's short story, then small-group discussion
 
 ---
 

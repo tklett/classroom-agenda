@@ -8,7 +8,9 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Friday, Dec 4
+- Grammar: Active and Passive Voice
+- Siddhartha Checkpoint 2 (Chapters 5-7)
 
 ---
 

@@ -8,7 +8,9 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Friday, Dec 4
+- Finish individual research paper planning
+- "Who cares / so what" revision on your texting-punctuation response
 
 ---
 
