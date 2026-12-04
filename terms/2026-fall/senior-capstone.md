@@ -8,14 +8,16 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Friday, Dec 4
-- Grammar: Active and Passive Voice
-- Siddhartha Checkpoint 2 (Chapters 5-7)
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Friday, Dec 4
+- Grammar: Active and Passive Voice
+- Siddhartha Checkpoint 2 (Chapters 5-7)
 
 ### Thursday, Dec 3
 - Continue reading *Siddhartha*

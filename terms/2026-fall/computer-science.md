@@ -8,13 +8,16 @@ title: Computer Science — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Friday, Dec 4
-- CertMaster work time
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Friday, Dec 4
+- Module 5-6 review
+- CertMaster work time
 
 ### Thursday, Dec 3
 - CertMaster work time

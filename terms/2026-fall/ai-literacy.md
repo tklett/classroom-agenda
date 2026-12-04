@@ -8,13 +8,15 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Friday, Dec 4
-- "Real Artists" Bridge Day: listen to Ken Liu's short story, then small-group discussion
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
+
+### Friday, Dec 4
+- "Real Artists" Bridge Day: listen to Ken Liu's short story, then small-group discussion
 
 ### Thursday, Dec 3
 - Voice Audit Poster: compare your baseline, your revision, and the AI's revision
