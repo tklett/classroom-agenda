@@ -8,13 +8,21 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Monday, Dec 7
-- Journal: connecting *The Hunger Games* and *Fahrenheit 451*
-- Finish reading *Fahrenheit 451*
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Monday, Dec 7
+- Journal: connecting *The Hunger Games* and *Fahrenheit 451*
+- Small-group discussion
+- Continue reading *Fahrenheit 451*
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
 
 ### Friday, Dec 4

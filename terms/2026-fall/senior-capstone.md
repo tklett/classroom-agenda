@@ -8,14 +8,21 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
+*Not yet planned. Check back soon.*
+
+---
+
+<details markdown="1" open>
+<summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
 ### Monday, Dec 7
 - Continue reading *Siddhartha*
 - Grammar
 - Make-up time for anyone absent Friday
 
----
+</details>
 
-<details markdown="1" open>
+<details markdown="1">
 <summary><strong>Week 15 (Nov 30–Dec 4)</strong></summary>
 
 ### Friday, Dec 4
