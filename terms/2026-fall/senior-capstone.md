@@ -8,7 +8,10 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Monday, Dec 7
+- Continue reading *Siddhartha*
+- Grammar
+- Make-up time for anyone absent Friday
 
 ---
 

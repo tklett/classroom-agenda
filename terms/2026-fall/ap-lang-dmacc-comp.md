@@ -8,7 +8,9 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Monday, Dec 7
+- Summary-response precision notes (new assessment Thursday)
+- Start the group research paper
 
 ---
 

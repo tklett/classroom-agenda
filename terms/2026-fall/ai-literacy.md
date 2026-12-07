@@ -8,7 +8,9 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+### Monday, Dec 7
+- Journal
+- Start your awareness campaign analysis
 
 ---
 
