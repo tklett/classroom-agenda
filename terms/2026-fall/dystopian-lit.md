@@ -8,7 +8,7 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Tuesday, Dec 8
+**Tuesday, Dec 8** — *Plan, not yet confirmed*
 - Journal
 - Building a comparative claim: *The Hunger Games* and *Fahrenheit 451*
 - Continue reading *Fahrenheit 451*

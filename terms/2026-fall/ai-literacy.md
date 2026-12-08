@@ -8,7 +8,7 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Tuesday, Dec 8
+**Tuesday, Dec 8** — *Plan, not yet confirmed*
 - Continue your Multimodal Campaign: build your three visual pieces
 
 ---

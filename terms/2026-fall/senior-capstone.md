@@ -8,7 +8,7 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-### Tuesday, Dec 8
+**Tuesday, Dec 8** — *Plan, not yet confirmed*
 - Find an op-ed (for your Ikigai paper)
 - Continue reading *Siddhartha*
 - Grammar: Parallel Structure
