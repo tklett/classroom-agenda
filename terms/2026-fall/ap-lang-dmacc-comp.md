@@ -8,14 +8,16 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 8** — *Plan, not yet confirmed*
-- Research paper drafting, day 2
-- More summary-response precision notes
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Tuesday, Dec 8
+- Research paper drafting, day 2
+- More summary-response precision notes
 
 ### Monday, Dec 7
 - Summary-response precision notes (new assessment Thursday)

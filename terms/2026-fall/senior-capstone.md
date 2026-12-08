@@ -8,15 +8,17 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 8** — *Plan, not yet confirmed*
-- Find an op-ed (for your Ikigai paper)
-- Continue reading *Siddhartha*
-- Grammar: Parallel Structure
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Tuesday, Dec 8
+- Find an op-ed (for your Ikigai paper)
+- Continue reading *Siddhartha*
+- Grammar: Parallel Structure
 
 ### Monday, Dec 7
 - Continue reading *Siddhartha*
