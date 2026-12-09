@@ -8,13 +8,15 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Wednesday, Dec 9** — *Plan, not yet confirmed*
-- Continue your Multimodal Campaign: keep refining images, or start your annotations if all three are done
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Wednesday, Dec 9
+- Continue your Multimodal Campaign: keep refining images, or start your annotations if all three are done
 
 ### Tuesday, Dec 8
 - Continue your Multimodal Campaign: build your three visual pieces

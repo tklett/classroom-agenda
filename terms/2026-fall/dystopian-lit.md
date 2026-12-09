@@ -8,14 +8,17 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Wednesday, Dec 9** — *Plan, not yet confirmed*
-- Thesis review
-- Continue reading *Fahrenheit 451*
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Wednesday, Dec 9
+- Thesis review
+- Paper brainstorming
+- Continue reading *Fahrenheit 451*
 
 ### Tuesday, Dec 8
 - Journal

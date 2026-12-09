@@ -8,14 +8,16 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Wednesday, Dec 9** — *Plan, not yet confirmed*
-- Continue reading *Siddhartha*
-- Vocab root practice set 2
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Wednesday, Dec 9
+- Continue reading *Siddhartha*
+- Vocab root practice set 2
 
 ### Tuesday, Dec 8
 - Find an op-ed (for your Ikigai paper)
