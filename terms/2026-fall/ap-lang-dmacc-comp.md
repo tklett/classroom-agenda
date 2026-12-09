@@ -8,7 +8,9 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Wednesday, Dec 9** — *Plan, not yet confirmed*
+- Research paper drafting, day 3 — combine into one essay
+- More summary-response precision notes
 
 ---
 

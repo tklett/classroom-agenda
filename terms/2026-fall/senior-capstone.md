@@ -8,7 +8,9 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Wednesday, Dec 9** — *Plan, not yet confirmed*
+- Continue reading *Siddhartha*
+- Vocab root practice set 2
 
 ---
 
