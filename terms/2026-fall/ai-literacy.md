@@ -8,7 +8,8 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Thursday, Dec 10** — *Plan, not yet confirmed*
+- Finish your Multimodal Campaign images and annotations, or work on your Cisco/Google certs if already done
 
 ---
 

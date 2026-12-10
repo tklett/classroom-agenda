@@ -8,7 +8,9 @@ title: Computer Science — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Thursday, Dec 10** — *Plan, not yet confirmed*
+- SchoolAI Module 5-6 review
+- CertMaster work time
 
 ---
 

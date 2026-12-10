@@ -8,7 +8,9 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Thursday, Dec 10** — *Plan, not yet confirmed*
+- Journal: Ikigai Part 1 ("What do you love?")
+- Group Discussion and LEGO Build
 
 ---
 
