@@ -8,14 +8,16 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 10** — *Plan, not yet confirmed*
-- Journal: Ikigai Part 1 ("What do you love?")
-- Group Discussion and LEGO Build
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Thursday, Dec 10
+- Journal: Ikigai Part 1 ("What do you love?")
+- Group Discussion and LEGO Build
 
 ### Wednesday, Dec 9
 - Continue reading *Siddhartha*

@@ -8,14 +8,16 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 10** — *Plan, not yet confirmed*
-- Chapter mapping in *Fahrenheit 451*
-- Continue reading
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Thursday, Dec 10
+- Chapter mapping in *Fahrenheit 451*
+- Continue reading
 
 ### Wednesday, Dec 9
 - Thesis review

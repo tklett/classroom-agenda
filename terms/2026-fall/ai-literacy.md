@@ -8,13 +8,15 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 10** — *Plan, not yet confirmed*
-- Finish your Multimodal Campaign images and annotations, or work on your Cisco/Google certs if already done
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Thursday, Dec 10
+- Finish your Multimodal Campaign images and annotations, or work on your Cisco/Google certs if already done
 
 ### Wednesday, Dec 9
 - Continue your Multimodal Campaign: keep refining images, or start your annotations if all three are done

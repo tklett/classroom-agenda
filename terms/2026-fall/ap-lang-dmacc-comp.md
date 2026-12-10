@@ -8,14 +8,16 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 10** — *Plan, not yet confirmed*
-- Summary-Response #2 assessment
-- Finish research paper drafting, if time remains
+*Not yet planned. Check back soon.*
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Thursday, Dec 10
+- Summary-Response #2 assessment
+- Finish research paper drafting, if time remains
 
 ### Wednesday, Dec 9
 - Research paper drafting, day 3 — combine into one essay
