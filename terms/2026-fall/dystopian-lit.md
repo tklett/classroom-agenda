@@ -9,7 +9,8 @@ title: Dystopian Literature — Agenda
 
 ## Next Class
 **Friday, Dec 11** — *Plan, not yet confirmed*
-- Background and context videos
+- Watch "Make Mine Freedom" and a *Fahrenheit 451* context video
+- Propaganda-technique analysis worksheet
 
 ---
 
