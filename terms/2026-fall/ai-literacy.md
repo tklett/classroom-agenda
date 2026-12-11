@@ -8,7 +8,8 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Friday, Dec 11** — *Plan, not yet confirmed*
+- Multimodal Campaign peer review
 
 ---
 

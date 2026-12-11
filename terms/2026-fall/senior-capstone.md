@@ -8,7 +8,8 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Friday, Dec 11** — *Plan, not yet confirmed*
+- Start your Ikigai essay: review the prompt, paste in your journals, submit your op-ed
 
 ---
 

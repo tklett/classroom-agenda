@@ -8,7 +8,8 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Not yet planned. Check back soon.*
+**Friday, Dec 11** — *Plan, not yet confirmed*
+- Background and context videos
 
 ---
 
