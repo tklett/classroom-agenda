@@ -8,13 +8,20 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Friday, Dec 11** — *Plan, not yet confirmed*
-- Multimodal Campaign peer review
+**Monday, Dec 14** — *Plan, not yet confirmed*
+- Start final project
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Friday, Dec 11
+- Multimodal Campaign peer review
+  > Write every answer in complete sentences.
+  > If you genuinely see no problem with something, flip the question and explain why it works, using a specific detail from the piece.
+  > Before judging the claim/audience guess, write your honest first impression — don't peek at the annotations first.
+- Final checklist: reread your partner's feedback and make at least one specific, named change because of it; check off the Final Check items for real; write an actual through-line sentence naming the single argument all three pieces make together
 
 ### Thursday, Dec 10
 - Finish your Multimodal Campaign images and annotations, or work on your Cisco/Google certs if already done

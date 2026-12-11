@@ -8,14 +8,17 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Friday, Dec 11** — *Plan, not yet confirmed*
-- Watch "Make Mine Freedom" and a *Fahrenheit 451* context video
-- Propaganda-technique analysis worksheet
+**Monday, Dec 14** — *Plan, not yet confirmed*
+- Allegory of the Cave
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Friday, Dec 11
+- Watched "Make Mine Freedom" (1948 Cold War propaganda cartoon) and a *Fahrenheit 451* context video
+- Propaganda-technique analysis worksheet, connecting to your Hunger Games paper claim
 
 ### Thursday, Dec 10
 - Chapter mapping in *Fahrenheit 451*

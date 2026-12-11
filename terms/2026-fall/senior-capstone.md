@@ -8,13 +8,16 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Friday, Dec 11** — *Plan, not yet confirmed*
-- Start your Ikigai essay: review the prompt, paste in your journals, submit your op-ed
+**Monday, Dec 14** — *Plan, not yet confirmed*
+- Continue Ikigai essay: revise Parts 1 and 2, work on Part 3 (op-ed)
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Friday, Dec 11
+- Start Ikigai essay: review the prompt, paste in Part 1 and 2 journals, submit op-ed, work on Parts 1-3
 
 ### Thursday, Dec 10
 - Journal: Ikigai Part 1 ("What do you love?")

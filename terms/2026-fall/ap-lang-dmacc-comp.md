@@ -8,13 +8,16 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Friday, Dec 11** — *Plan, not yet confirmed*
-- Peer review: Group Synthesis Essay (station rotation)
+**Monday, Dec 14** — *Plan, not yet confirmed*
+- Start paper revisions
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Friday, Dec 11
+- Peer review: Group Synthesis Essay (station rotation — Supports and Sources, Commentary and Reasoning, Theory and So What)
 
 ### Thursday, Dec 10
 - Summary-Response #2 assessment

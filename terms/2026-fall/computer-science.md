@@ -8,13 +8,17 @@ title: Computer Science — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Friday, Dec 11** — *Plan, not yet confirmed*
-- CertMaster work time
+**Monday, Dec 14** — *Plan, not yet confirmed*
+- No plan posted yet
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
+
+### Friday, Dec 11
+- "Fix the Errors" Google Classroom discussion question (6 statements to correct)
+- CertMaster work time
 
 ### Thursday, Dec 10
 - SchoolAI Module 5-6 review
