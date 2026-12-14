@@ -9,7 +9,7 @@ title: Computer Science — Agenda
 
 ## Next Class
 **Monday, Dec 14** — *Plan, not yet confirmed*
-- No plan posted yet
+- Final CertMaster push (Modules 1-8 due Thursday) + semester-end project choice: see directions on Google Classroom
 
 ---
 

@@ -9,7 +9,12 @@ title: Dystopian Literature — Agenda
 
 ## Next Class
 **Monday, Dec 14** — *Plan, not yet confirmed*
-- Allegory of the Cave
+- Allegory of the Cave, then an "After Discussion Question" connecting it to your Resistance Paper claim
+  > In your paper, you're arguing that dystopian societies ______ [your working claim].
+  >
+  > Pick ONE moment from the Allegory of the Cave excerpts: the chains, the pain of the light, the threat of death for freeing someone, or the "blind eyes" passage.
+  >
+  > Explain how it shows the same thing your claim is about. Does it confirm your claim, or complicate it?
 
 ---
 
