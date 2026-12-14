@@ -8,12 +8,20 @@ title: Computer Science — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Monday, Dec 14** — *Plan, not yet confirmed*
-- Final CertMaster push (Modules 1-8 due Thursday) + semester-end project choice: see directions on Google Classroom
+*Plan — not yet confirmed...*
+- ...
 
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Monday, Dec 14
+- Final CertMaster push (Modules 1-8 due Thursday) + semester-end project choice: see directions on Google Classroom
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
 
 ### Friday, Dec 11

@@ -8,12 +8,20 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Monday, Dec 14** — *Plan, not yet confirmed*
-- Final capstone kickoff: choose your project — a School Helper Bot (BoodleBox), a Study App (NotebookLM), or an open "Build What's Missing" — and land on a one-paragraph pitch (option, problem, audience)
+*Plan — not yet confirmed...*
+- ...
 
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Monday, Dec 14
+- Final capstone kickoff: choose your project — a School Helper Bot (BoodleBox), a Study App (NotebookLM), or an open "Build What's Missing" — and land on a one-paragraph pitch (option, problem, audience)
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
 
 ### Friday, Dec 11

@@ -8,12 +8,21 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Monday, Dec 14** — *Plan, not yet confirmed*
-- Group Synthesis Essay revisions: APA formatting pass — see directions on Google Classroom
+**Tuesday, Dec 15** — *Plan, not yet confirmed*
+- Class time to revise Summary-Response #2, based on feedback
 
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Monday, Dec 14
+- Group Synthesis Essay revisions: APA formatting pass — see directions on Google Classroom
+- Summary-Response #2 test corrections (reviewed feedback; revision time tomorrow)
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
 
 ### Friday, Dec 11

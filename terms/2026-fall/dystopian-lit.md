@@ -8,17 +8,26 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Monday, Dec 14** — *Plan, not yet confirmed*
+*Plan — not yet confirmed...*
+- ...
+
+---
+
+<details markdown="1" open>
+<summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Monday, Dec 14
 - Allegory of the Cave, then an "After Discussion Question" connecting it to your Resistance Paper claim
   > In your paper, you're arguing that dystopian societies ______ [your working claim].
   >
   > Pick ONE moment from the Allegory of the Cave excerpts: the chains, the pain of the light, the threat of death for freeing someone, or the "blind eyes" passage.
   >
   > Explain how it shows the same thing your claim is about. Does it confirm your claim, or complicate it?
+- Final Paper prompt released: see directions on Google Classroom
 
----
+</details>
 
-<details markdown="1" open>
+<details markdown="1">
 <summary><strong>Week 16 (Dec 7–11)</strong></summary>
 
 ### Friday, Dec 11
