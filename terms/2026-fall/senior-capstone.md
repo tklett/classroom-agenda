@@ -9,7 +9,20 @@ title: Senior Capstone — Agenda
 
 ## Next Class
 **Monday, Dec 14** — *Plan, not yet confirmed*
-- Continue Ikigai essay: revise Parts 1 and 2, work on Part 3 (op-ed)
+- Continue Ikigai essay (Mr. Klett out today; sub covering)
+  > Since I'm gone today, use this time to work on the following:
+  >
+  > 1. Open your Ikigai starter doc and go to the Drafting tab.
+  >
+  > 2. Parts 1 and 2 - Paste your Chapters 8-10 journal under Part 1 and your Chapters 5-7 journal under Part 2. Then revise each one. Add one specific moment and say why it matters. Aim for a couple of solid paragraphs each.
+  >
+  > 3. Part 3 - Check your Classroom comments to see if your op-ed was approved. If it was, start writing: explain the need, tell what the writer argues, say whether you agree and why, and connect it to your passions and skills from Parts 1 and 2. If it needs to be replaced, pick a new op-ed first and submit it in Classroom.
+  >
+  > 4. Check your work - Read what you wrote. Does each part sound like you?
+  >
+  > Finished early? Read Chapters 11-12. Question leaders need to submit questions by end of the day on Wednesday.
+  >
+  > Reminders: Don't paste anything into your doc except your own journals. If you use AI, follow the directions in the assignment. We'll do Part 4 (SchoolLinks) and the Works Cited later this week.
 
 ---
 
