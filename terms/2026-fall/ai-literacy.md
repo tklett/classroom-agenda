@@ -9,7 +9,7 @@ title: AI Literacy — Agenda
 
 ## Next Class
 **Monday, Dec 14** — *Plan, not yet confirmed*
-- Start final project
+- Final capstone kickoff: choose your project — a School Helper Bot (BoodleBox), a Study App (NotebookLM), or an open "Build What's Missing" — and land on a one-paragraph pitch (option, problem, audience)
 
 ---
 
