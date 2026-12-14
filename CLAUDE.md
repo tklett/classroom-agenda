@@ -36,6 +36,19 @@ answer keys, or internal debates about pacing/sequencing. Keep this
 mechanical, not a judgment call per entry — that's what makes minimal
 intervention from Tom safe.
 
+**When Tom has already posted full directions to Google Classroom**
+(added 2026-12-14, per Tom — he found the site getting too wordy,
+Senior Capstone especially), keep the entry to one line pointing
+there instead of reproducing the directions: `Work on Ikigai: see
+directions on Google Classroom.` This applies to assignment
+instructions, checklists, and similar — content students already have
+live access to elsewhere. It does NOT apply to verbatim prompts that
+have no other home for a student to reference (journal questions, exit
+tickets, discussion prompts) — those still get quoted in full, same as
+always. When in doubt, a short activity name/description on its own
+(no Classroom pointer) is fine too, matching how brief entries already
+looked before a given day grew a long gclass post.
+
 ## 3. The two update triggers (piggyback workflow)
 
 Both of these ride on conversations that already happen in the private

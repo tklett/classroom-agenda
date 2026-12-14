@@ -9,22 +9,7 @@ title: AP Lang / DMACC Comp — Agenda
 
 ## Next Class
 **Monday, Dec 14** — *Plan, not yet confirmed*
-- Group Synthesis Essay revisions: APA formatting pass
-  > I'll provide a printed copy of the APA Student Paper Checklist attached here. You don't need to check every box. Here's what to review for this paper, by page.
-  >
-  > Page 1-2: Student Title Page — Check every box.
-  >
-  > Page 2: Paper Format — Check: Page Header, Font and Font Size, Line Spacing, Margins, and Paragraph Alignment and Indentation. Skip: Paper Length.
-  >
-  > Page 2: Paper Organization — Check Introduction carefully: your paper's title is repeated on the first line of the first page of text, centered and bold, before your opening paragraph. Don't write an "Introduction" heading. Also check Page Order: your References go on a new page. Skip: Text and Headings.
-  >
-  > Page 2-4: Writing Style, Grammar, and Mechanics of Style — Check: Continuity. Give these a quick scan: Conciseness and Clarity, Quotation Marks, Capitalization, and Numbers. Check Bias-Free Language if your case discusses groups of people. Skip: Abbreviations, Statistics, and Lists.
-  >
-  > Page 4-5: Tables and Figures — Skip. They don't apply to this paper.
-  >
-  > Page 5-6: In-Text Citations — Check every box.
-  >
-  > Page 6-7: References — Check every box.
+- Group Synthesis Essay revisions: APA formatting pass — see directions on Google Classroom
 
 ---
 
