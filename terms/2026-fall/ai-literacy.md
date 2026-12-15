@@ -9,7 +9,8 @@ title: AI Literacy — Agenda
 
 ## Next Class
 **Tuesday, Dec 15** — *Plan, not yet confirmed*
-- Build day: start your initial AI "app"
+- Build day: start your initial AI "app," plus in-class beta testing
+- Coming up: study hall beta testing Wed 12/16, wrap-up + presentation prep Thu 12/17, presentations Fri 12/21
 
 ---
 
