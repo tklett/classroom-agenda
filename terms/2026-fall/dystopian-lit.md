@@ -8,13 +8,16 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 15** — *Plan, not yet confirmed*
-- Work time on the Final Paper
+*Plan — not yet confirmed...*
+- ...
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Tuesday, Dec 15
+- Work time on the Final Paper
 
 ### Monday, Dec 14
 - Allegory of the Cave, then an "After Discussion Question" connecting it to your Resistance Paper claim

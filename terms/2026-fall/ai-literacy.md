@@ -8,14 +8,17 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 15** — *Plan, not yet confirmed*
-- Build day: start your initial AI "app," plus in-class beta testing
-- Coming up: study hall beta testing Wed 12/16, wrap-up + presentation prep Thu 12/17, presentations Fri 12/21
+**Wednesday, Dec 16** — *Plan, not yet confirmed*
+- Study hall beta testing (continued from yesterday's in-class testing)
+- Coming up: wrap-up + presentation prep Thu 12/17, presentations Fri 12/21
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Tuesday, Dec 15
+- Build day: start your initial AI "app," plus in-class beta testing
 
 ### Monday, Dec 14
 - Final capstone kickoff: choose your project — a School Helper Bot (BoodleBox), a Study App (NotebookLM), or an open "Build What's Missing" — and land on a one-paragraph pitch (option, problem, audience)

@@ -8,13 +8,16 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Tuesday, Dec 15** — *Plan, not yet confirmed*
-- SchoolLinks demo, then work time on Ikigai (Part 4)
+*Plan — not yet confirmed...*
+- ...
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Tuesday, Dec 15
+- SchoolLinks demo, then work time on Ikigai (Part 4)
 
 ### Monday, Dec 14
 - Work on Ikigai: see directions on Google Classroom (Mr. Klett out today; sub covering)
