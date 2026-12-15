@@ -8,8 +8,8 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Plan — not yet confirmed...*
-- ...
+**Tuesday, Dec 15** — *Plan, not yet confirmed*
+- SchoolLinks demo, then work time on Ikigai (Part 4)
 
 ---
 

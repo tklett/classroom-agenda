@@ -8,8 +8,8 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Plan — not yet confirmed...*
-- ...
+**Tuesday, Dec 15** — *Plan, not yet confirmed*
+- Build day: start your initial AI "app"
 
 ---
 
