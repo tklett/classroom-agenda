@@ -10,6 +10,7 @@ title: AP Lang / DMACC Comp — Agenda
 ## Next Class
 **Tuesday, Dec 15** — *Plan, not yet confirmed*
 - Class time to revise Summary-Response #2, based on feedback
+- Continue the APA Checklist pass: check out the citation links in Google Classroom
 
 ---
 
