@@ -8,15 +8,18 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Wednesday, Dec 16** — *Plan, not yet confirmed*
-- Finish the APA Checklist pass (share your paper with Mr. Klett if you want feedback)
-- Ethics Bowl White Paper assigned: see directions and rubric on Google Classroom (due at your exam period — 12/18 or 12/21, depending on your section)
-- Review your brainstorming for the White Paper
+*Plan — not yet confirmed...*
+- ...
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Wednesday, Dec 16
+- Finish the APA Checklist pass (share your paper with Mr. Klett if you want feedback)
+- Ethics Bowl White Paper assigned: see directions and rubric on Google Classroom (due at your exam period — 12/18 or 12/21, depending on your section)
+- Review your brainstorming for the White Paper
 
 ### Tuesday, Dec 15
 - Class time to revise Summary-Response #2, based on feedback

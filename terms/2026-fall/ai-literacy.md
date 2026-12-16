@@ -8,14 +8,17 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Wednesday, Dec 16** — *Plan, not yet confirmed*
-- Work time, plus study hall beta testing (continued from yesterday's in-class testing)
-- Coming up: wrap-up + presentation prep Thu 12/17, presentations Fri 12/21
+**Thursday, Dec 17** — *Plan, not yet confirmed*
+- Wrap up the build, start prepping for Friday's presentation
+- Coming up: presentations Fri 12/21
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Wednesday, Dec 16
+- Work time, plus study hall beta testing (continued from Tuesday's in-class testing)
 
 ### Tuesday, Dec 15
 - Build day: start your initial AI "app," plus in-class beta testing

@@ -8,13 +8,16 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Wednesday, Dec 16** — *Plan, not yet confirmed*
-- Review op-ed excerpts, work on Ikigai
+*Plan — not yet confirmed...*
+- ...
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Wednesday, Dec 16
+- Review op-ed excerpts, work on Ikigai
 
 ### Tuesday, Dec 15
 - SchoolLinks demo, then work time on Ikigai (Part 4)

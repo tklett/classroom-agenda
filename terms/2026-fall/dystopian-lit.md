@@ -8,13 +8,17 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Wednesday, Dec 16** — *Plan, not yet confirmed*
-- Review questions, work on the Final Paper
+*Plan — not yet confirmed...*
+- ...
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Wednesday, Dec 16
+- Review questions, work on the Final Paper
+- Brainstorm for the final discussion
 
 ### Tuesday, Dec 15
 - Work time on the Final Paper
