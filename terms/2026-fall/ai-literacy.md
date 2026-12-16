@@ -9,7 +9,7 @@ title: AI Literacy — Agenda
 
 ## Next Class
 **Wednesday, Dec 16** — *Plan, not yet confirmed*
-- Study hall beta testing (continued from yesterday's in-class testing)
+- Work time, plus study hall beta testing (continued from yesterday's in-class testing)
 - Coming up: wrap-up + presentation prep Thu 12/17, presentations Fri 12/21
 
 ---
