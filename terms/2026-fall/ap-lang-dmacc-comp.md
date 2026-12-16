@@ -8,8 +8,8 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Plan — not yet confirmed...*
-- ...
+**Wednesday, Dec 16** — *Plan, not yet confirmed*
+- Ethics Bowl White Paper assigned: see directions and rubric on Google Classroom (due at your exam period — 12/18 or 12/21, depending on your section)
 
 ---
 
