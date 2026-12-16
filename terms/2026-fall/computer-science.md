@@ -8,13 +8,16 @@ title: Computer Science — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Wednesday, Dec 16** — *Plan, not yet confirmed*
-- Final exam review questions, plus CertMaster work time
+*Plan — not yet confirmed...*
+- ...
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Wednesday, Dec 16
+- Final exam review questions, plus CertMaster work time
 
 ### Tuesday, Dec 15
 - CertMaster push continues / project-menu work time
