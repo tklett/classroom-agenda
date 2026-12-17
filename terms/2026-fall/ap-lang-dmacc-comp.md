@@ -8,8 +8,9 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Plan — not yet confirmed...*
-- ...
+**Thursday, Dec 17** — *Plan, not yet confirmed*
+- Finish the research paper (check it's on your document in the Google Classroom stream)
+- Review your brainstorming for the final writing prompt
 
 ---
 

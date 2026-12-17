@@ -8,8 +8,10 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Plan — not yet confirmed...*
-- ...
+**Thursday, Dec 17** — *Plan, not yet confirmed*
+- Paper review questions
+- Finish the Final Paper
+- Brainstorm for the final discussion
 
 ---
 

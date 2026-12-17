@@ -8,8 +8,9 @@ title: Computer Science — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Plan — not yet confirmed...*
-- ...
+**Thursday, Dec 17** — *Plan, not yet confirmed*
+- Final exam review questions
+- CertMaster work time
 
 ---
 

@@ -8,8 +8,9 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-*Plan — not yet confirmed...*
-- ...
+**Thursday, Dec 17** — *Plan, not yet confirmed*
+- Finish Ikigai
+- Question leaders: submit your final Siddhartha questions
 
 ---
 

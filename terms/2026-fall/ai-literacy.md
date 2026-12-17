@@ -9,7 +9,7 @@ title: AI Literacy — Agenda
 
 ## Next Class
 **Thursday, Dec 17** — *Plan, not yet confirmed*
-- Wrap up the build, start prepping for Friday's presentation
+- Finish the beta of your project, conduct beta testing
 - Coming up: presentations Fri 12/21
 
 ---
