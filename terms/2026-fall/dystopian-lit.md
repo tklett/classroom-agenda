@@ -8,15 +8,19 @@ title: Dystopian Literature — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 17** — *Plan, not yet confirmed*
-- Paper review questions
-- Finish the Final Paper
-- Brainstorm for the final discussion
+**Friday, Dec 18** — *Plan, not yet confirmed*
+- Final Paper due (period 7 exam period)
+- Watch the short film *2081*, then final discussion: "What does it mean to resist? Is resistance ever enough?"
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Thursday, Dec 17
+- Paper review questions
+- Finish the Final Paper
+- Brainstorm for the final discussion
 
 ### Wednesday, Dec 16
 - Review questions, work on the Final Paper

@@ -8,14 +8,17 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 17** — *Plan, not yet confirmed*
-- Finish Ikigai
-- Question leaders: submit your final Siddhartha questions
+**Friday, Dec 18** — *Plan, not yet confirmed*
+- Final exam: "Capstone Final: Ikigai Paper and Op-Ed" in TypeWriter
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Thursday, Dec 17
+- Finish Ikigai
+- Question leaders: submit your final Siddhartha questions
 
 ### Wednesday, Dec 16
 - Review op-ed excerpts, work on Ikigai

@@ -8,14 +8,17 @@ title: AP Lang / DMACC Comp — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 17** — *Plan, not yet confirmed*
-- Finish the research paper (check it's on your document in the Google Classroom stream)
-- Review your brainstorming for the final writing prompt
+**Friday, Dec 18** — *Plan, not yet confirmed*
+- Ethics Bowl White Paper due (period 3 exam period) — finish and submit in Google Classroom
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Thursday, Dec 17
+- Finish the research paper (check it's on your document in the Google Classroom stream)
+- Review your brainstorming for the final writing prompt
 
 ### Wednesday, Dec 16
 - Finish the APA Checklist pass (share your paper with Mr. Klett if you want feedback)

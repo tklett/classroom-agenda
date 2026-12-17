@@ -8,14 +8,17 @@ title: Computer Science — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 17** — *Plan, not yet confirmed*
-- Final exam review questions
-- CertMaster work time
+**Monday, Dec 21** — *Plan, not yet confirmed*
+- Final exam (period 8 exam period)
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Thursday, Dec 17
+- Final exam review questions
+- CertMaster work time
 
 ### Wednesday, Dec 16
 - Final exam review questions, plus CertMaster work time

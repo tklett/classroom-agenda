@@ -8,14 +8,17 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Thursday, Dec 17** — *Plan, not yet confirmed*
-- Finish the beta of your project, conduct beta testing
-- Coming up: presentations Fri 12/21
+**Monday, Dec 21** — *Plan, not yet confirmed*
+- Final capstone presentations
 
 ---
 
 <details markdown="1" open>
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Thursday, Dec 17
+- Finish the beta of your project, conduct beta testing
+- Work on your Google/Cisco certifications (quick links in Google Classroom)
 
 ### Wednesday, Dec 16
 - Work time, plus study hall beta testing (continued from Tuesday's in-class testing)
