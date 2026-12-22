@@ -8,12 +8,22 @@ title: AI Literacy — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Monday, Dec 21** — *Plan, not yet confirmed*
-- Final capstone presentations
+**Fall semester is complete.** Next Class resumes Spring 2027.
 
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 18 (Dec 21–22)</strong></summary>
+
+### Tuesday, Dec 22
+Last day of semester.
+
+### Monday, Dec 21
+- Final capstone presentations
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
 
 ### Thursday, Dec 17

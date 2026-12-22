@@ -8,13 +8,23 @@ title: Senior Capstone — Agenda
 [← Back to all classes](../../index.html)
 
 ## Next Class
-**Friday, Dec 18** — *Plan, not yet confirmed*
-- Final exam: "Capstone Final: Ikigai Paper and Op-Ed" in TypeWriter
+**Fall semester is complete.** Next Class resumes Spring 2027.
 
 ---
 
 <details markdown="1" open>
+<summary><strong>Week 18 (Dec 21–22)</strong></summary>
+
+### Tuesday, Dec 22
+Last day of semester.
+
+</details>
+
+<details markdown="1">
 <summary><strong>Week 17 (Dec 14–18)</strong></summary>
+
+### Friday, Dec 18
+- Final exam: "Capstone Final: Ikigai Paper and Op-Ed" in TypeWriter
 
 ### Thursday, Dec 17
 - Finish Ikigai
