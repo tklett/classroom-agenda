@@ -94,9 +94,15 @@ archive.
 _config.yml                     — site title, description (shows in footer)
 _includes/footer.html           — overrides minima's default footer (removes
                                    the duplicate title Jekyll normally repeats)
-index.md                        — homepage, links to the CURRENT term's
-                                   course pages only
-terms/2026-fall/
+index.md                        — homepage: current term's course pages
+                                   linked inline, past terms linked one
+                                   line each under "Past Semesters" —
+                                   see §5
+terms/<term>/                   — one folder per term (e.g. 2026-fall,
+                                   2027-spring)
+  index.md                        — past-term landing page (5 course
+                                     links) — only needed once a term
+                                     has ended; see §5
   ai-literacy.md
   ap-lang-dmacc-comp.md
   dystopian-lit.md
@@ -143,12 +149,46 @@ Escape them (`\_\_\_`) before publishing.
 
 ## 5. Archiving by term
 
-When a term ends, **don't move or delete anything.** Just update
-`index.md`'s links to point at the new term's `terms/<term>/` files
-instead. The old term's pages stay exactly where they are — reachable
-by direct URL or by browsing the repo, just no longer linked from the
-homepage. This is deliberate: "there for someone hunting, not on the
-homepage."
+When a term ends, **don't move or delete anything.** History stays
+genuinely reachable from the live site, not just by direct URL —
+revised 2026-12-22 from the original "unlinked, reachable by URL only"
+approach once Tom asked for past terms to actually be browsable.
+
+**Structure:**
+- `index.md` (the homepage) has two sections: the **current term**,
+  inline, one link per course (this is what students use daily, so it
+  stays one click away) — and **Past Semesters** below it, one line
+  per past term linking to that term's own landing page (not one line
+  per course — keeps the homepage from growing by 5 links every
+  term).
+- Each past term gets a landing page at `terms/<term>/index.md` — a
+  short page with just that term's 5 course links. Create this when
+  the term ends (it doesn't need to exist while the term is current,
+  since the homepage already links each course page directly during
+  that term).
+
+**When a new term starts:**
+1. Create `terms/<new-term>/` with fresh course pages (empty "Next
+   Class" placeholder, no archive yet — see existing pages for shape).
+   A course that's a direct continuation of a prior-term course (e.g.
+   DMACC's ENG 105 → ENG 106, Comp I → Comp II) still gets a **new**
+   page here, not an edit to the old term's page — same course, new
+   term's file, matching how every other continuing course works.
+2. Update `index.md`: move the just-ended term's 5 inline links into
+   a one-line "Past Semesters" entry pointing at
+   `terms/<that-term>/index.md`-style landing page you also create
+   now (step 3), then replace the "current term" section with the new
+   term's 5 links.
+3. Create `terms/<just-ended-term>/index.md` (the landing page
+   described above).
+4. **Update `display.html`'s `COURSES` array** — its five `url` fields
+   are hardcoded to the current term's path and don't update
+   themselves. Easy to miss since the homepage and course pages all
+   work fine without this step; only the classroom kiosk display
+   breaks (it'll keep fetching the old term's now-frozen pages).
+5. Site title in `_config.yml` stays term-neutral ("Classroom
+   Agenda") — don't reintroduce a term name there; it was changed
+   2026-12-22 specifically so it wouldn't need touching every term.
 
 ## 6. Classroom display (`display.html`)
 
