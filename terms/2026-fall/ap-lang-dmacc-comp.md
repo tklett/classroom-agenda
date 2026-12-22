@@ -1,5 +1,6 @@
 ---
 layout: default
+nav_exclude: true
 title: AP Lang / DMACC Comp — Agenda
 ---
 

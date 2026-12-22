@@ -181,12 +181,22 @@ approach once Tom asked for past terms to actually be browsable.
    term's 5 links.
 3. Create `terms/<just-ended-term>/index.md` (the landing page
    described above).
-4. **Update `display.html`'s `COURSES` array** — its five `url` fields
+4. **Give the just-ended term's 6 pages (its 5 course pages plus its
+   new `index.md`) `nav_exclude: true` in front matter.** The minima
+   theme auto-builds a top-of-site nav from every page that has a
+   `title`, so without this the nav fills up with every term's pages
+   at once (discovered 2026-12-22 — see the nav screenshot that
+   prompted this). The new term's 5 pages should NOT get
+   `nav_exclude` — they're meant to show there, so the nav always
+   just lists the current term's classes. The root `index.md` also
+   carries `nav_exclude: true` (added 2026-12-22) since it's already
+   reachable via the site title/logo.
+5. **Update `display.html`'s `COURSES` array** — its five `url` fields
    are hardcoded to the current term's path and don't update
    themselves. Easy to miss since the homepage and course pages all
    work fine without this step; only the classroom kiosk display
    breaks (it'll keep fetching the old term's now-frozen pages).
-5. Site title in `_config.yml` stays term-neutral ("Classroom
+6. Site title in `_config.yml` stays term-neutral ("Classroom
    Agenda") — don't reintroduce a term name there; it was changed
    2026-12-22 specifically so it wouldn't need touching every term.
 
