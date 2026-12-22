@@ -1,6 +1,5 @@
 ---
 layout: default
-nav_exclude: true
 ---
 
 # Classroom Agenda

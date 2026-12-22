@@ -1,6 +1,5 @@
 ---
 layout: default
-nav_exclude: true
 title: Dystopian Literature — Agenda
 ---
 

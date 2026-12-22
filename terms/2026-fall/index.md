@@ -1,6 +1,5 @@
 ---
 layout: default
-nav_exclude: true
 title: Fall 2026 — Agenda Archive
 ---
 

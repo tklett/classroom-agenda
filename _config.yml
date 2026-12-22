@@ -3,3 +3,15 @@ description: "See your teacher if you have questions."
 theme: minima
 exclude:
   - CLAUDE.md
+# Top nav allowlist — minima 2.5.2's header.html has NO nav_exclude
+# support (checked the installed gem source 2026-12-22); front-matter
+# nav_exclude: true on a page does nothing in this theme version.
+# header_pages is the only thing minima's header.html actually reads:
+# when set, it shows ONLY these paths instead of every page with a
+# title. Update this list each term — see CLAUDE.md §5.
+header_pages:
+  - terms/2027-spring/ai-literacy.md
+  - terms/2027-spring/ap-lang-dmacc-comp.md
+  - terms/2027-spring/dystopian-lit.md
+  - terms/2027-spring/senior-capstone.md
+  - terms/2027-spring/computer-science.md

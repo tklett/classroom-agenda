@@ -181,16 +181,33 @@ approach once Tom asked for past terms to actually be browsable.
    term's 5 links.
 3. Create `terms/<just-ended-term>/index.md` (the landing page
    described above).
-4. **Give the just-ended term's 6 pages (its 5 course pages plus its
-   new `index.md`) `nav_exclude: true` in front matter.** The minima
-   theme auto-builds a top-of-site nav from every page that has a
-   `title`, so without this the nav fills up with every term's pages
-   at once (discovered 2026-12-22 — see the nav screenshot that
-   prompted this). The new term's 5 pages should NOT get
-   `nav_exclude` — they're meant to show there, so the nav always
-   just lists the current term's classes. The root `index.md` also
-   carries `nav_exclude: true` (added 2026-12-22) since it's already
-   reachable via the site title/logo.
+4. **Update `header_pages` in `_config.yml` to the new term's 5 source
+   paths.** The minima theme auto-builds a top-of-site nav from every
+   page that has a `title`, which fills up with every term's pages at
+   once — discovered 2026-12-22, and **front-matter `nav_exclude:
+   true` does NOT fix this**: tried it first, confirmed by building
+   the site locally and reading the installed minima 2.5.2 gem's own
+   `header.html` that this theme version has no such feature at all,
+   it's entirely ignored. The actual (and only) mechanism this
+   header.html reads is `site.header_pages` in `_config.yml` — when
+   set, it replaces the "every page with a title" default with
+   exactly that list, in that order. Set it to the new term's 5
+   `.md` source paths (not the built `.html` paths), e.g.:
+   ```yaml
+   header_pages:
+     - terms/2027-spring/ai-literacy.md
+     - terms/2027-spring/ap-lang-dmacc-comp.md
+     - terms/2027-spring/dystopian-lit.md
+     - terms/2027-spring/senior-capstone.md
+     - terms/2027-spring/computer-science.md
+   ```
+   No per-page front matter is needed on any page, past or current —
+   don't add `nav_exclude` anywhere, it's dead weight that does
+   nothing in this theme version. **Before trusting any nav change
+   without GitHub Pages' build delay**, verify locally: `bundle
+   install` then `bundle exec jekyll build --destination /tmp/out`,
+   then check `/tmp/out/index.html`'s `<div class="trigger">` for the
+   actual rendered links.
 5. **Update `display.html`'s `COURSES` array** — its five `url` fields
    are hardcoded to the current term's path and don't update
    themselves. Easy to miss since the homepage and course pages all
